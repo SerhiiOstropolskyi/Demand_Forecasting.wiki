@@ -23,7 +23,7 @@ This repository contains a demand forecasting application built with Python, uti
 
 Ensure Docker and Docker Compose are installed on your system. If not, follow the Docker installation steps included in **Docker.txt**.
 
-To launch Kafka and Zookeeper instances, navigate to the repository's root directory and run: **sudo docker-compose up -d**
+To launch Kafka and Zookeeper instances, navigate to the repository's root directory and run in the WSL console: **sudo docker-compose up -d**
 
 * Verify that Kafka and Zookeeper are running correctly:  **sudo docker-compose ps**
 
