@@ -10,7 +10,7 @@ This repository contains a demand forecasting application built with Python, uti
 
 ### Prerequisites
 * Python 3.11.1
-* Docker and Docker Compose (WSL)
+* Docker and Docker Compose (WSL subsystem)
 * Apache Kafka (included in the Docker setup)
 
 ### Application Setup
@@ -36,6 +36,10 @@ To launch Kafka and Zookeeper instances, navigate to the repository's root direc
 * To stop the Kafka and Zookeeper services without removing them: **docker-compose stop**
 
 * To stop and remove all Docker containers associated with the application: **docker-compose down**
+
+* Setting the Message Lifetime (10s -> 10000ms):
+ 
+**sudo docker exec -it <container_id> kafka-configs --bootstrap-server localhost:9092 --alter --entity-type topics --entity-name sales_data --add-config retention.ms=10000**
 
 ### Running the Application
 
